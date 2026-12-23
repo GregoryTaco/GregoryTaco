@@ -1,16 +1,39 @@
-## Hi there 👋
+# Greetings, I'm GregoryTaco 👋
 
-<!--
-**GregoryTaco/GregoryTaco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS developer who loves music and gardening
 
-Here are some ideas to get you started:
+I'm a iOS developer. Terminal dweller.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Who am I
+
+- 🗣️ Native Hungarian, fluent Japanese
+- 🔭 Currently building a parser for an obscure format
+- 🌱 Learning Bulgarian and Arabic
+- ⚡ Into film photography
+
+## Off-screen
+
+- Never far from tea
+- Always up for a good book recommendation
+
+## Spoken languages
+
+- Native Lithuanian, fluent Swedish
+
+## Right now
+
+- 🔨 Building a small CLI tool
+- 🧪 Exploring automation
+- 📍 Around Madrid, Spain
+
+## Daily drivers
+
+- `TypeScript & Next.js`
+- `SQL & PostgreSQL`
+- `JavaScript & React`
+- `JavaScript & Node.js`
+- `Go & Docker`
+
+---
+
+_Stay hungry, stay foolish. — Stewart Brand_
